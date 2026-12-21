@@ -2,12 +2,12 @@
 
 set -eu
 
-tag="v3.1.4"
-commit="0e48502cf5ef34e2e60bbd3617aa19945712f705"
-build_date="2026-10-20T17:33:02Z"
+tag="v3.1.7"
+commit="b885999ed48e497e2d8992e9bb89a3b69eedf687"
+build_date="2026-12-17T14:05:43Z"
 
-amd64_checksum="424e2c97d0b45fd7a6b608a87f090f35633f4c23ece5f092d48bba11aaf4bbfa"
-arm64_checksum="ade83b7aac62e131cacfe96d958948b2150cc9efec46a570a2649b8e27dedad2"
+amd64_checksum="51c91de4d1a42872db0067b48518175e8cb08f6c1d53c21bdc8cb1c552f53afe"
+arm64_checksum="c84ae4e7cf6e53144927a255cc74f160d737d916332d2e78eec681ec33b90977"
 
 declare -A binary_checksums
 binary_checksums['amd64']="$amd64_checksum"
